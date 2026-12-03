@@ -1,0 +1,11 @@
+test_high (test_server.Test.test_high) ... ok
+test_http (test_server.Test.test_http) ... ok
+test_invalid_url (test_server.Test.test_invalid_url) ... ok
+test_sinhala (test_server.Test.test_sinhala) ... ok
+test_unknown (test_server.Test.test_unknown) ... ok
+test_url (test_server.Test.test_url) ... ok
+
+----------------------------------------------------------------------
+Ran 6 tests in 0.527s
+
+OK
